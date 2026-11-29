@@ -2,6 +2,15 @@
 # Fetches latest tweets and merges with existing posts
 # Keeps max 150 most recent tweets (LIFO)
 
+- title: Much of the data that's important to us is locked behind websites that we
+    use every day, whether it'...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2127028342964597063
+  date: '2026-11-29'
+  excerpt: Much of the data that's important to us is locked behind websites that
+    we use every day, whether it's utility companies, banks, or shopping sites like
+    amazon. They don't make it easy for us to find th...
+  image: ''
 - title: A sneaky super-power that came out of the recent merging of Claude Chat and
     Claude Cowork is that sk...
   source: twitter
@@ -1192,12 +1201,4 @@
   date: '2026-08-27'
   excerpt: Considering how integral Excalidraw is to my everyday, $72/yr is money
     well spent
-  image: ''
-- title: I’m starting to think it’s all coordinated. AI floods the web with 1000-word
-    articles and while we’r...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2092961947553591468
-  date: '2026-08-27'
-  excerpt: I’m starting to think it’s all coordinated. AI floods the web with 1000-word
-    articles and while we’re yelling about slop, it’s quietly building agent communities
   image: ''
