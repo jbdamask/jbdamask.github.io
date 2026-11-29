@@ -2,6 +2,12 @@
 # Fetches RSS feed (latest 5) and merges with existing posts
 # This preserves older posts not in the RSS feed
 
+- title: 'Use Claude to export your data from any website '
+  source: substack
+  url: https://johndamask.substack.com/p/use-claude-to-export-your-data-from
+  date: '2026-11-29'
+  excerpt: 'Claude Skill: Account History Export'
+  image: https://substackcdn.com/image/fetch/$s_!5M-l!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F45ef89ee-eac8-4ba0-b9f1-8be8fa8e61fd_1020x626.png
 - title: The Idle Agent Problem
   source: substack
   url: https://johndamask.substack.com/p/the-idle-agent-problem
