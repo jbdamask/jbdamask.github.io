@@ -1,6 +1,20 @@
 # External posts from LinkedIn, Twitter, etc.
 # Add your posts here and they'll appear in the unified feed
 
+- title: "Account History Export: a Claude skill for your account data"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7532535672063307777/
+  date: 2026-11-28
+  excerpt: "A generic Claude skill that uses the Claude for Chrome extension to find transactions, statements, and invoices on banks, utilities, Amazon, and other sites. It downloads everything, extracts line items into a spreadsheet, and produces a report with a summary and charts. Claude never sees your passwords."
+  image: ""
+
+- title: "Claude skills can now use subagents"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7532050663720075264/
+  date: 2026-11-27
+  excerpt: "Since Claude Chat and Cowork merged, skills can spawn subagents. For judgment-heavy work like legal review, several subagents can process the same facts and the primary agent reconciles their answers, showing people where their expertise is actually needed."
+  image: ""
+
 - title: "Smoking a Thanksgiving turkey with ChatGPT"
   source: linkedin
   url: https://www.linkedin.com/feed/update/urn:li:activity:7531765086399496192/
