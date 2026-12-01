@@ -1,6 +1,13 @@
 # External posts from LinkedIn, Twitter, etc.
 # Add your posts here and they'll appear in the unified feed
 
+- title: "Transcribing handwritten notes into Notion with Claude"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7533496617958793216/
+  date: 2026-12-01
+  excerpt: "Connect Notion to Claude, scrawl in a notebook, then take a video in the Claude mobile app (Opus) while turning the pages, pausing a couple seconds on each. Tell Claude to transcribe everything and add it to a new Notion page."
+  image: ""
+
 - title: "Account History Export: a Claude skill for your account data"
   source: linkedin
   url: https://www.linkedin.com/feed/update/urn:li:activity:7532535672063307777/
