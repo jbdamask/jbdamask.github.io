@@ -2,6 +2,24 @@
 # Fetches latest tweets and merges with existing posts
 # Keeps max 150 most recent tweets (LIFO)
 
+- title: 'One of the smartest people I know just issued an edict: no human-written
+    code allowed in the repo. T...'
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2127964973561262179
+  date: '2026-12-02'
+  excerpt: 'One of the smartest people I know just issued an edict: no human-written
+    code allowed in the repo. The fact is, this person works at a major bank that
+    has had access to mythos. The number of issues it...'
+  image: ''
+- title: 'Steps to transcribe hand-written notes into a Notion page with Claude: 1.
+    Connect Notion to Claude 2...'
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2127913921365655582
+  date: '2026-12-01'
+  excerpt: 'Steps to transcribe hand-written notes into a Notion page with Claude:
+    1. Connect Notion to Claude 2. Scrawl in a notebook 3. Open new chat in Claude
+    mobile. Set model to Opus 4. Take a video of noteb...'
+  image: ''
 - title: Much of the data that's important to us is locked behind websites that we
     use every day, whether it'...
   source: twitter
@@ -1184,21 +1202,4 @@
   url: https://twitter.com/jbdamask/status/2093057191666151818
   date: '2026-08-27'
   excerpt: Very happy with my Rocky Surf logo. I should have it made into a puzzle
-  image: ''
-- title: 'Create your own font: 1. ChatGPT: "Make a fun font. All letters and characters.
-    Image and .ttf" 2. U...'
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2092993663798239449
-  date: '2026-08-27'
-  excerpt: 'Create your own font: 1. ChatGPT: "Make a fun font. All letters and characters.
-    Image and .ttf" 2. Upload to Claude Design. Grab design system. 3. Implement with
-    Claude Code'
-  image: ''
-- title: Considering how integral Excalidraw is to my everyday, $72/yr is money well
-    spent
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2092979804496683058
-  date: '2026-08-27'
-  excerpt: Considering how integral Excalidraw is to my everyday, $72/yr is money
-    well spent
   image: ''
