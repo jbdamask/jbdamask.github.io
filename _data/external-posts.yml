@@ -1,6 +1,20 @@
 # External posts from LinkedIn, Twitter, etc.
 # Add your posts here and they'll appear in the unified feed
 
+- title: "Replicating a clinical trials landscape viewer in one hour"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7534437535679266816/
+  date: 2026-12-03
+  excerpt: "Using a homegrown harness to run a team of Claude agents, I replicated much of Citeline's Landscape viewer in an hour: 100,000+ trials from ClinicalTrials.gov mapped to disease areas with MeSH terms, MoA data from Open Targets, and a serverless AWS web app. It used about 8% of my weekly token allotment."
+  image: ""
+
+- title: "How we run teams of AI coding agents is changing fast"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7534289793854132224/
+  date: 2026-12-03
+  excerpt: "In 2026 we've gone from independent agents in separate terminals to self-organizing teams to teams that mimic human ones. Steve Yegge's Gas Town organized agents by role and had the human talk to one managing agent. I've had the most success with that design, but newer models let me work differently."
+  image: ""
+
 - title: "Teaching Claude so the lessons stick"
   source: linkedin
   url: https://www.linkedin.com/feed/update/urn:li:activity:7533725284202713089/
