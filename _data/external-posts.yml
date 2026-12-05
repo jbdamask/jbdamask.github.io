@@ -15,6 +15,13 @@
   excerpt: "In 2026 we've gone from independent agents in separate terminals to self-organizing teams to teams that mimic human ones. Steve Yegge's Gas Town organized agents by role and had the human talk to one managing agent. I've had the most success with that design, but newer models let me work differently."
   image: ""
 
+- title: "Opportunity cost matters more than token cost"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7534039804708282368/
+  date: 2026-12-02
+  excerpt: "Responding to Ian Michel's model-cost experiment: I care less about token price than about how much I give up babysitting a model. I'd rather pay for Opus than fuss with model routing, and even swarms of frontier models still need compensatory mechanisms on big projects."
+  image: ""
+
 - title: "Teaching Claude so the lessons stick"
   source: linkedin
   url: https://www.linkedin.com/feed/update/urn:li:activity:7533725284202713089/
