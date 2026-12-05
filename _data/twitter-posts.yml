@@ -2,6 +2,15 @@
 # Fetches latest tweets and merges with existing posts
 # Keeps max 150 most recent tweets (LIFO)
 
+- title: 'Me: Did you figure out the bluetooth connection issue? Claude: I believe
+    so, but it''s unconfirmed un...'
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2129207116204212524
+  date: '2026-12-05'
+  excerpt: 'Me: Did you figure out the bluetooth connection issue? Claude: I believe
+    so, but it''s unconfirmed until you try it on a real board. Me: hmmmm....should
+    you make a better bluetooth client-server simula...'
+  image: ''
 - title: What can be built in a month? What can be built in a day? What can be built
     in an hour? It's importa...
   source: twitter
@@ -1197,13 +1206,4 @@
   date: '2026-08-30'
   excerpt: The fact that chatbots like Gemini can't actually operate Google products
     is a PITA. Hopefully just temporary
-  image: ''
-- title: Rocky Surf is not only very useful, but I really like the look of it, too.
-    Custom fonts, call-to-act...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2093321465391108268
-  date: '2026-08-28'
-  excerpt: Rocky Surf is not only very useful, but I really like the look of it, too.
-    Custom fonts, call-to-action components pop, chill cloudy-night vibe. Makes it
-    so easy to manage my cloud-based coding agents...
   image: ''
