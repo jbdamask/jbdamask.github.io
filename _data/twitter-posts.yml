@@ -2,6 +2,21 @@
 # Fetches latest tweets and merges with existing posts
 # Keeps max 150 most recent tweets (LIFO)
 
+- title: yep, even opus 5.5 will mess with you on occasion
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2129629454297084164
+  date: '2026-12-06'
+  excerpt: yep, even opus 5.5 will mess with you on occasion
+  image: ''
+- title: Spotify Wrapped is cool. Claude Code Wrapped is cooler (here's mine). Make
+    your own with this starte...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2129364785682866587
+  date: '2026-12-05'
+  excerpt: 'Spotify Wrapped is cool. Claude Code Wrapped is cooler (here''s mine).
+    Make your own with this starter prompt: Make a "Wrapped" video of the user''s
+    year with Claude Code: a vertical, year-in-review rec...'
+  image: ''
 - title: 'Me: Did you figure out the bluetooth connection issue? Claude: I believe
     so, but it''s unconfirmed un...'
   source: twitter
@@ -1190,20 +1205,4 @@
   url: https://twitter.com/jbdamask/status/2094234139339694258
   date: '2026-08-31'
   excerpt: Grok is actually a pretty good writer
-  image: ''
-- title: I think i've gotten dumber trying to understand wtf opus and fable are saying.
-    At least I feel dumbe...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2094170915475009977
-  date: '2026-08-30'
-  excerpt: I think i've gotten dumber trying to understand wtf opus and fable are
-    saying. At least I feel dumber.
-  image: ''
-- title: The fact that chatbots like Gemini can't actually operate Google products
-    is a PITA. Hopefully just ...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2094143099853259217
-  date: '2026-08-30'
-  excerpt: The fact that chatbots like Gemini can't actually operate Google products
-    is a PITA. Hopefully just temporary
   image: ''
