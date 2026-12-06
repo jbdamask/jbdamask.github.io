@@ -1,6 +1,13 @@
 # External posts from LinkedIn, Twitter, etc.
 # Add your posts here and they'll appear in the unified feed
 
+- title: "Claude Code Wrapped: a starter prompt for your year in review"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7535129564734271488/
+  date: 2026-12-05
+  excerpt: "Spotify Wrapped is cool. Claude Code Wrapped is cooler. Here's a starter prompt that has Claude turn your Claude Code history, GitHub accounts, and project websites into a vertical year-in-review video: one idea per slide, a big number, and a short line with some personality."
+  image: ""
+
 - title: "Replicating a clinical trials landscape viewer in one hour"
   source: linkedin
   url: https://www.linkedin.com/feed/update/urn:li:activity:7534437535679266816/
