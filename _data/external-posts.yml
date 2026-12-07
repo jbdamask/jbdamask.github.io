@@ -1,6 +1,13 @@
 # External posts from LinkedIn, Twitter, etc.
 # Add your posts here and they'll appear in the unified feed
 
+- title: "Having Claude Code build a controller for my TV"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7535555103324295169/
+  date: 2026-12-06
+  excerpt: "Claude Code kept asking what was on the screen, so I turned the laptop to face the TV and let it watch while it debugs. The setup: I talk to Claude on my phone, which hits a custom MCP server on AWS that talks to a Raspberry Pi on my WiFi, which controls the TV."
+  image: ""
+
 - title: "Claude Code Wrapped: a starter prompt for your year in review"
   source: linkedin
   url: https://www.linkedin.com/feed/update/urn:li:activity:7535129564734271488/
