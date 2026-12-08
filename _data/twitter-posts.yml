@@ -2,6 +2,12 @@
 # Fetches latest tweets and merges with existing posts
 # Keeps max 150 most recent tweets (LIFO)
 
+- title: I love reset day
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2130445153110196386
+  date: '2026-12-08'
+  excerpt: I love reset day
+  image: ''
 - title: Claude Voice Mode on mobile is awesome. Instead of listening to podcasts
     in the car, I burn tokens. ...
   source: twitter
@@ -1202,13 +1208,4 @@
   date: '2026-09-02'
   excerpt: Adversarial agents to stress-test plans should be baked into coding harnesses.
     They save time, tokens, and money.
-  image: ''
-- title: Coding agents still have a tendency to be addition machines. Find bug? Add
-    code to fix. I run in to ...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2095141840148152499
-  date: '2026-09-02'
-  excerpt: Coding agents still have a tendency to be addition machines. Find bug?
-    Add code to fix. I run in to this even when claude.md/agent.md directs agents
-    to keep things simple. As of now, the only answers ...
   image: ''
