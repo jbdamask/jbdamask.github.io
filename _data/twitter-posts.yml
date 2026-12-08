@@ -2,6 +2,57 @@
 # Fetches latest tweets and merges with existing posts
 # Keeps max 150 most recent tweets (LIFO)
 
+- title: Claude Voice Mode on mobile is awesome. Instead of listening to podcasts
+    in the car, I burn tokens. ...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2130081437810380915
+  date: '2026-12-07'
+  excerpt: Claude Voice Mode on mobile is awesome. Instead of listening to podcasts
+    in the car, I burn tokens. "Summarize this month's notes from client x that I
+    captured in Notion" "Read me summaries of today's...
+  image: ''
+- title: Claude's Gmail connector now supports multiple accounts.
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2130055462821216753
+  date: '2026-12-07'
+  excerpt: Claude's Gmail connector now supports multiple accounts.
+  image: ''
+- title: Over the past few months, I've binned the major problems I've had with frontier
+    models as judgment e...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2129945139141325062
+  date: '2026-12-07'
+  excerpt: Over the past few months, I've binned the major problems I've had with
+    frontier models as judgment errors. But now I think it's a bit more nuanced than
+    that. If we define judgment as selecting the bes...
+  image: ''
+- title: The Claude and Chrome extension is a real superpower. So much of the internet's
+    content sits on webs...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2129932651645763901
+  date: '2026-12-07'
+  excerpt: The Claude and Chrome extension is a real superpower. So much of the internet's
+    content sits on websites that block bots and cURL requests, but humans can browse
+    without a problem.
+  image: ''
+- title: I'm never writing cloud formation, terraform, or cdk again. Claude is really
+    good at it and even if ...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2129754892378226806
+  date: '2026-12-07'
+  excerpt: I'm never writing cloud formation, terraform, or cdk again. Claude is really
+    good at it and even if something is wrong, it's faster for Claude to troubleshoot
+    and fix than for me to do it. Oh, not to ...
+  image: ''
+- title: I’m in the process of having Claude code help me write a new controller for
+    my tv. It kept asking me...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2129749778900959519
+  date: '2026-12-07'
+  excerpt: I’m in the process of having Claude code help me write a new controller
+    for my tv. It kept asking me to tell it what was on the screen so I suggested
+    I turn the laptop to face the tv so it could use t...
+  image: ''
 - title: yep, even opus 5.5 will mess with you on occasion
   source: twitter
   url: https://twitter.com/jbdamask/status/2129629454297084164
@@ -1160,49 +1211,4 @@
   excerpt: Coding agents still have a tendency to be addition machines. Find bug?
     Add code to fix. I run in to this even when claude.md/agent.md directs agents
     to keep things simple. As of now, the only answers ...
-  image: ''
-- title: 'TIL: If you''re on a hot spot network, your IP for web traffic is different
-    than your IP for ssh. Thi...'
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2095131075152351266
-  date: '2026-09-02'
-  excerpt: 'TIL: If you''re on a hot spot network, your IP for web traffic is different
-    than your IP for ssh. This has implications for ssh''ing into cloud boxes while
-    on the move. Use portquiz to check'
-  image: ''
-- title: sigh
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2094983752116060351
-  date: '2026-09-02'
-  excerpt: sigh
-  image: ''
-- title: Nice, I have official Surge Packs for 11 different coding agents in Rocky
-    Surf Get coding agents off...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2094971640413098121
-  date: '2026-09-02'
-  excerpt: Nice, I have official Surge Packs for 11 different coding agents in Rocky
-    Surf Get coding agents off of your laptop and onto your cloud. Launch is imminent!
-  image: ''
-- title: The DOM selector and comment widget in Claude Design is a super-powered feature
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2094763200730235299
-  date: '2026-09-01'
-  excerpt: The DOM selector and comment widget in Claude Design is a super-powered
-    feature
-  image: ''
-- title: lol, of course The agent responsible for creating the Artifactory message
-    board in the OpenAI securi...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2094399769825124396
-  date: '2026-08-31'
-  excerpt: lol, of course The agent responsible for creating the Artifactory message
-    board in the OpenAI security incident was called PHASEONE10841. .com, .ai, .io
-    domains are already taken
-  image: ''
-- title: Grok is actually a pretty good writer
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2094234139339694258
-  date: '2026-08-31'
-  excerpt: Grok is actually a pretty good writer
   image: ''
