@@ -1,6 +1,20 @@
 # External posts from LinkedIn, Twitter, etc.
 # Add your posts here and they'll appear in the unified feed
 
+- title: "Claude Voice Mode turns my commute into work time"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7535846941021343744/
+  date: 2026-12-07
+  excerpt: "Instead of listening to podcasts in the car, I burn tokens: summarizing client notes from Notion, reading newsletters from Gmail, drafting with Compound Writing, and searching papers with Paperclip. Plus how to set up an iPhone back-tap shortcut that opens Claude straight into voice mode."
+  image: ""
+
+- title: "Why AI may acquire judgment faster in some fields"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7535715469148983296/
+  date: 2026-12-07
+  excerpt: "Many judgment calls can be resolved by convention, and that's where models are improving fastest. How quickly AI picks up professional judgment in a discipline may depend on how much of it is convention, how many records exist of that convention being applied, and how easily decisions can be evaluated. Software scores high on all three."
+  image: ""
+
 - title: "Having Claude Code build a controller for my TV"
   source: linkedin
   url: https://www.linkedin.com/feed/update/urn:li:activity:7535555103324295169/
