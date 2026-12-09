@@ -1,6 +1,13 @@
 # External posts from LinkedIn, Twitter, etc.
 # Add your posts here and they'll appear in the unified feed
 
+- title: "AI vs AI: fighting off a hacker on Now I Get It!"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7536271649638264832/
+  date: 2026-12-08
+  excerpt: "A hacker's AI spent a night and a day throwing brute force attacks at Now I Get It!, and my AI kept patching. I worked it from the breakfast table, the school drop-off, and an Uber to dinner until Claude and I got ahead of the attacker and sent them packing by 9:08pm."
+  image: ""
+
 - title: "Claude Voice Mode turns my commute into work time"
   source: linkedin
   url: https://www.linkedin.com/feed/update/urn:li:activity:7535846941021343744/
