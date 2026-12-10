@@ -2,6 +2,14 @@
 # Fetches RSS feed and merges with existing posts
 # This preserves older posts not in the RSS feed
 
+- title: 'Security incident report: the December 8 attack on Now I Get It!'
+  source: nowigetit
+  url: https://nowigetit.us/blog/security-incident-report-the-december-8-attack-on-.html
+  date: '2026-12-09'
+  excerpt: 'On December 8 someone attacked nowigetit.us in two waves. No customer
+    personal information was exposed and no customer account was accessed. Here''s
+    the full report: what happened, what the attacker go...'
+  image: ''
 - title: LLM post-processing
   source: nowigetit
   url: https://nowigetit.us/blog/llm-post-processing.html
