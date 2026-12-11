@@ -2,6 +2,75 @@
 # Fetches latest tweets and merges with existing posts
 # Keeps max 150 most recent tweets (LIFO)
 
+- title: Hackers came with their AI. Claude and I battled them until they couldn't
+    take it anymore. This is t...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2131244994778271903
+  date: '2026-12-11'
+  excerpt: Hackers came with their AI. Claude and I battled them until they couldn't
+    take it anymore. This is the new state of warfare, even for small apps. If you
+    have customers, you have a responsibility to ke...
+  image: ''
+- title: All of a sudden, Claude Voice Mode works in projects. Yes!
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2131135778587840900
+  date: '2026-12-10'
+  excerpt: All of a sudden, Claude Voice Mode works in projects. Yes!
+  image: ''
+- title: Claude shooting me emoji responses is new...and weird
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2131135693904826760
+  date: '2026-12-10'
+  excerpt: Claude shooting me emoji responses is new...and weird
+  image: ''
+- title: 'Conjecture: Software is becoming more like the music business. Individuals
+    or small teams ship lots ...'
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2130653167893217341
+  date: '2026-12-09'
+  excerpt: 'Conjecture: Software is becoming more like the music business. Individuals
+    or small teams ship lots of products quickly looking for a hit. Then the hits
+    stick around for a few months and peter out. Th...'
+  image: ''
+- title: Commercial software isn't dead. Not by a long shot. Even enterprise SaaS
+    isn't dead, though I doubt ...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2130651755343905115
+  date: '2026-12-09'
+  excerpt: Commercial software isn't dead. Not by a long shot. Even enterprise SaaS
+    isn't dead, though I doubt I'd invest in any. Enterprises favor smooth operations
+    and factor in total cost of ownership. It wil...
+  image: ''
+- title: I’ve got a good AI vs AI story coming soon. A hacker tried breaking into
+    Now I get It! (the app that...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2130507992445382720
+  date: '2026-12-09'
+  excerpt: I’ve got a good AI vs AI story coming soon. A hacker tried breaking into
+    Now I get It! (the app that turns scientific articles into web pages anyone can
+    understand) last night. I saw footprints this m...
+  image: ''
+- title: Ok, looks like we kicked this hacker to the curb
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2130499930233962552
+  date: '2026-12-09'
+  excerpt: Ok, looks like we kicked this hacker to the curb
+  image: ''
+- title: Been fighting this hacker all through dinner. Seems like things are buttoned
+    up. Security was good b...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2130499456277606740
+  date: '2026-12-09'
+  excerpt: Been fighting this hacker all through dinner. Seems like things are buttoned
+    up. Security was good before but his brute force attacks found a couple of exploits.
+    No money lost or customer affected.
+  image: ''
+- title: Battling attackers while in an uber
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2130453301606879298
+  date: '2026-12-09'
+  excerpt: Battling attackers while in an uber
+  image: ''
 - title: I love reset day
   source: twitter
   url: https://twitter.com/jbdamask/status/2130445153110196386
@@ -1141,71 +1210,4 @@
   date: '2026-09-06'
   excerpt: Nice! Got the add-provider skill working so new cloud providers can be
     dynamically added to Rocky Surf. Now I can fire up Droplets on Digital Ocean
-  image: ''
-- title: It's really not about coding anymore. It's about bringing ideas into the
-    world as fast as they come....
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2096448044564680943
-  date: '2026-09-06'
-  excerpt: It's really not about coding anymore. It's about bringing ideas into the
-    world as fast as they come. The problem is that there's a never-ending stream
-    of ideas so I'm glued to my agents. A cyber-symbi...
-  image: ''
-- title: I'm still getting used to how freaking slow Fable 5.1 is
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2096029037399302205
-  date: '2026-09-05'
-  excerpt: I'm still getting used to how freaking slow Fable 5.1 is
-  image: ''
-- title: approvals in coding agents should be banned
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2096019157884027103
-  date: '2026-09-04'
-  excerpt: approvals in coding agents should be banned
-  image: ''
-- title: Six months ago working with coding agents meant they'd grind for about 20
-    mins. So I'd run a bunch o...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2096012809905561893
-  date: '2026-09-04'
-  excerpt: Six months ago working with coding agents meant they'd grind for about
-    20 mins. So I'd run a bunch of agents on different projects and be able to keep
-    them in mind. Now that agents run for 1hr+, I hav...
-  image: ''
-- title: ''
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2095946499528004085
-  date: '2026-09-04'
-  excerpt: ''
-  image: ''
-- title: Hmmmm…..if astral is AGI then why isn’t it maxxing all benchmarks? And if
-    it’s AGI, isn’t it the las...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2095680531031568441
-  date: '2026-09-04'
-  excerpt: Hmmmm…..if astral is AGI then why isn’t it maxxing all benchmarks? And
-    if it’s AGI, isn’t it the last model to be trained?
-  image: ''
-- title: This is my CLAUDE.md these days.
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2095181404459892798
-  date: '2026-09-02'
-  excerpt: This is my CLAUDE.md these days.
-  image: ''
-- title: I feel a bit sorry to the next generation of software engineers. They'll
-    never need to learn terms l...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2095175883606704196
-  date: '2026-09-02'
-  excerpt: I feel a bit sorry to the next generation of software engineers. They'll
-    never need to learn terms like "exponential backoff" or "idempotency". And they'll
-    never lose hours of their lives struggling w...
-  image: ''
-- title: Adversarial agents to stress-test plans should be baked into coding harnesses.
-    They save time, token...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2095147249567170972
-  date: '2026-09-02'
-  excerpt: Adversarial agents to stress-test plans should be baked into coding harnesses.
-    They save time, tokens, and money.
   image: ''
