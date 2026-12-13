@@ -1,6 +1,27 @@
 # External posts from LinkedIn, Twitter, etc.
 # Add your posts here and they'll appear in the unified feed
 
+- title: "GPT Astra 6.3 builds a beatbox lesson from a prompt"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7537633709710213120/
+  date: 2026-12-12
+  excerpt: "I fumbled through a description of a beatbox teaching video with real-time technique annotations, a synced vocal spectrum analyzer, player controls, and a sweepable EQ, and GPT Astra 6.3 built it. Now I'm trying to work out what this means for bespoke, disposable software in education."
+  image: ""
+
+- title: "Turning my hacker-attack blog post into an action movie"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7537563708731060224/
+  date: 2026-12-12
+  excerpt: "I pointed OpenAI's new Astra model at my detailed write-up of the attack on Now I Get It! and asked for an action movie. It caught the two waves and the different fixes for each, then added an epilogue about the Sentinel that now watches for new attacks."
+  image: ""
+
+- title: "Chat with documents is back, and it reads to you"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7537528860213420033/
+  date: 2026-12-12
+  excerpt: "The old \"chat with your documents\" apps were clunky, but frontier models and their mobile apps make the idea feel natural. I have Claude read to me on car rides, and here's how to set up a scheduled task that emails you a daily digest of new Anthropic and Claude posts."
+  image: ""
+
 - title: "AI vs AI: fighting off a hacker on Now I Get It!"
   source: linkedin
   url: https://www.linkedin.com/feed/update/urn:li:activity:7536271649638264832/
