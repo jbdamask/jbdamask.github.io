@@ -2,6 +2,33 @@
 # Fetches latest tweets and merges with existing posts
 # Keeps max 150 most recent tweets (LIFO)
 
+- title: I'm stunned. Astra 6.3 one-shotted this beatbox analyzer. Make a beatbox
+    educational video from this...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2131864237785993517
+  date: '2026-12-12'
+  excerpt: I'm stunned. Astra 6.3 one-shotted this beatbox analyzer. Make a beatbox
+    educational video from this performance of Wing's song, Dopamine. Make it for
+    an aspirational beatboxer who wants to learn what...
+  image: ''
+- title: OpenAI's new Astra model is causing quite a buzz around video generation.
+    I pointed it at a blog pos...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2131798962688450621
+  date: '2026-12-12'
+  excerpt: OpenAI's new Astra model is causing quite a buzz around video generation.
+    I pointed it at a blog post I wrote about the hacker attack on my app, Now I Get
+    It! and asked for an action movie. The blog p...
+  image: ''
+- title: Engineers used to build fancy AI apps to "chat with documents". The concept
+    was that humans would de...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2131763317765005707
+  date: '2026-12-12'
+  excerpt: Engineers used to build fancy AI apps to "chat with documents". The concept
+    was that humans would delegate reading a doc to an LLM and then just ask it questions.
+    This turned out to be pretty clunky a...
+  image: ''
 - title: Hackers came with their AI. Claude and I battled them until they couldn't
     take it anymore. This is t...
   source: twitter
@@ -1184,30 +1211,4 @@
   excerpt: I used to think I had a lot of ideas. But now I see that the number was
     artificially limited by execution speed. The fact that AI lets us test more ideas
     is true in absolute terms, but I'm not sure ho...
-  image: ''
-- title: In praise of consistent, hard work. Super proud of my son. He recorded 450
-    hrs of grind over 11 mont...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2096601895817142593
-  date: '2026-09-06'
-  excerpt: In praise of consistent, hard work. Super proud of my son. He recorded
-    450 hrs of grind over 11 months making this Geometry Dash level (no, you probably
-    can't beat it). Designed and aligned around a @...
-  image: https://pbs.twimg.com/news_img/2095248744664985602/8i8MsCYG?format=jpg&name=orig
-- title: One learning from building Rocky Surf is that designing truly personalized
-    apps is possible. Simply ...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2096591901948256433
-  date: '2026-09-06'
-  excerpt: One learning from building Rocky Surf is that designing truly personalized
-    apps is possible. Simply decide the fixed and variable parts of yr app, have yr
-    agents build a plug-in system and hand users ...
-  image: ''
-- title: Nice! Got the add-provider skill working so new cloud providers can be dynamically
-    added to Rocky Su...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2096584330638184485
-  date: '2026-09-06'
-  excerpt: Nice! Got the add-provider skill working so new cloud providers can be
-    dynamically added to Rocky Surf. Now I can fire up Droplets on Digital Ocean
   image: ''
