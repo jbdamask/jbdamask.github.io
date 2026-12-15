@@ -2,6 +2,12 @@
 # Fetches RSS feed (latest 5) and merges with existing posts
 # This preserves older posts not in the RSS feed
 
+- title: Writing with LLMs
+  source: substack
+  url: https://johndamask.substack.com/p/writing-with-llms
+  date: '2026-12-14'
+  excerpt: Partner instead of delegate
+  image: https://substackcdn.com/image/fetch/$s_!aM9f!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7de89e29-c091-4640-a0b7-23ab2a0d2fe2_992x146.png
 - title: 'Use Claude to export your data from any website '
   source: substack
   url: https://johndamask.substack.com/p/use-claude-to-export-your-data-from
