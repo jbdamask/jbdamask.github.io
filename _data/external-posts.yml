@@ -1,6 +1,13 @@
 # External posts from LinkedIn, Twitter, etc.
 # Add your posts here and they'll appear in the unified feed
 
+- title: "Writing with Claude's Voice Mode"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7538263363106217984/
+  date: 2026-12-14
+  excerpt: "I'm a slow writer and LLMs are bad ones, so delegating doesn't save me much time. Pacing my office while talking a draft through with Claude's Voice Mode works better: I get feedback as I go, it edits docs while I watch, and it reads long drafts back to me when my eyes give out."
+  image: ""
+
 - title: "GPT Astra 6.3 builds a beatbox lesson from a prompt"
   source: linkedin
   url: https://www.linkedin.com/feed/update/urn:li:activity:7537633709710213120/
