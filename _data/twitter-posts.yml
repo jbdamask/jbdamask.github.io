@@ -2,6 +2,15 @@
 # Fetches latest tweets and merges with existing posts
 # Keeps max 150 most recent tweets (LIFO)
 
+- title: I wanted Claude to grab the transcript from a video last night but Claude
+    Mobile can't do it. Since ...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2132994400443596803
+  date: '2026-12-16'
+  excerpt: I wanted Claude to grab the transcript from a video last night but Claude
+    Mobile can't do it. Since it was connected to my computer it popped open the Claude
+    in Chrome extension there, browsed to the ...
+  image: ''
 - title: 'Hot take: We''ll see the rebirth of $0.99 software in 2027'
   source: twitter
   url: https://twitter.com/jbdamask/status/2132579834479923448
@@ -1198,12 +1207,3 @@
     Since then, I've done much of my coding from cloud VMs (aws, gcp, &amp; hetzner)
     with several different harnesses. Decided to tur...
   image: https://pbs.twimg.com/news_img/2098213879947952132/2G1x2Gn7?format=jpg&name=orig
-- title: 'Modern website design: T-2 weeks: ChatGPT makes me a logo and font, load
-    into Claude Design. T-1 wee...'
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2097786039888667003
-  date: '2026-09-09'
-  excerpt: 'Modern website design: T-2 weeks: ChatGPT makes me a logo and font, load
-    into Claude Design. T-1 week: v1 finished. Plain. T-1 day: Asked Fable to make
-    app walkthrough vids. Awesome. T-4 hrs: Find ran...'
-  image: ''
