@@ -1,6 +1,13 @@
 # External posts from LinkedIn, Twitter, etc.
 # Add your posts here and they'll appear in the unified feed
 
+- title: "Claude Projects works like a primary agent with minions"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7538591639913672705/
+  date: 2026-12-15
+  excerpt: "The new Claude Projects feels like how engineers use coding agents now: you talk to a primary agent and it hands work to background threads. Because Claude can make documents and web pages, a project can become a self-contained research workspace, like an LLM wiki of papers with a graph viewer to zoom around it."
+  image: ""
+
 - title: "Writing with Claude's Voice Mode"
   source: linkedin
   url: https://www.linkedin.com/feed/update/urn:li:activity:7538263363106217984/
