@@ -1,6 +1,13 @@
 # External posts from LinkedIn, Twitter, etc.
 # Add your posts here and they'll appear in the unified feed
 
+- title: "Hot take: 2027 brings repos full of specs, no code"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7539165828626153472/
+  date: 2026-12-16
+  excerpt: "I expect a steep rise in GitHub repos that hold only specification documents, with coding agents building the app in whatever language, cloud, and database the user wants. I'll bet a dollar it starts with existing commercial apps, since an agent with a browser can turn most of one into specs in minutes."
+  image: ""
+
 - title: "Claude Projects works like a primary agent with minions"
   source: linkedin
   url: https://www.linkedin.com/feed/update/urn:li:activity:7538591639913672705/
