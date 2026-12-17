@@ -2,6 +2,24 @@
 # Fetches latest tweets and merges with existing posts
 # Keeps max 150 most recent tweets (LIFO)
 
+- title: Unit tests aren't enough to protect a production app running on AWS. Chaos
+    testing and Red Teams are...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2133594694957379944
+  date: '2026-12-17'
+  excerpt: Unit tests aren't enough to protect a production app running on AWS. Chaos
+    testing and Red Teams are two ways to shore up robustness and security. Chaos
+    testing simulates Murphy's Law against the most...
+  image: ''
+- title: 'Hear me out: In 2027 we''re going to see a surge of specification repos
+    on GitHub. No code; just tech...'
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2133339648898535463
+  date: '2026-12-16'
+  excerpt: 'Hear me out: In 2027 we''re going to see a surge of specification repos
+    on GitHub. No code; just tech-agnostic specs. Language, cloud, database, etc will
+    be implementation details left for coding agent...'
+  image: ''
 - title: I wanted Claude to grab the transcript from a video last night but Claude
     Mobile can't do it. Since ...
   source: twitter
@@ -1188,22 +1206,4 @@
   excerpt: 'Rocky Surf implements two things that will quickly become tables stakes
     for all software: 1. UI interface for humans and MCP interface for agents 2. Extensible
     architecture so that customization, even...'
-  image: https://pbs.twimg.com/news_img/2098213879947952132/2G1x2Gn7?format=jpg&name=orig
-- title: For regular work it’s still mostly CC but I’m increasingly pairing with gpt
-    since sol/astra. Also ex...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2098221098613526682
-  date: '2026-09-11'
-  excerpt: For regular work it’s still mostly CC but I’m increasingly pairing with
-    gpt since sol/astra. Also experimenting with open models so I needed a way to
-    quickly package and deploy harnesses to VMs. Rocky...
-  image: ''
-- title: Rocky Surf started late last year after Claude Code crashed my laptop. Since
-    then, I've done much of...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2098213879503274437
-  date: '2026-09-11'
-  excerpt: Rocky Surf started late last year after Claude Code crashed my laptop.
-    Since then, I've done much of my coding from cloud VMs (aws, gcp, &amp; hetzner)
-    with several different harnesses. Decided to tur...
   image: https://pbs.twimg.com/news_img/2098213879947952132/2G1x2Gn7?format=jpg&name=orig
