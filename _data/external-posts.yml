@@ -1,6 +1,13 @@
 # External posts from LinkedIn, Twitter, etc.
 # Add your posts here and they'll appear in the unified feed
 
+- title: "Chaos testing and red teams for AWS apps"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7539360020417720321/
+  date: 2026-12-17
+  excerpt: "Unit tests aren't enough to protect a production app on AWS. Chaos testing throws Murphy's Law at your critical paths, like database locks and network blips, while red teaming probes attacks from outsiders and registered users. Findings become issues for coding agents to fix."
+  image: ""
+
 - title: "Hot take: 2027 brings repos full of specs, no code"
   source: linkedin
   url: https://www.linkedin.com/feed/update/urn:li:activity:7539165828626153472/
