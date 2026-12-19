@@ -2,6 +2,20 @@
 # Fetches latest tweets and merges with existing posts
 # Keeps max 150 most recent tweets (LIFO)
 
+- title: Good stuff. I asked Claude code to make an editor that included videos so
+    it went with a Rickroll fo...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2134021405226496439
+  date: '2026-12-18'
+  excerpt: Good stuff. I asked Claude code to make an editor that included videos
+    so it went with a Rickroll for the test. Modern day hello world right there
+  image: ''
+- title: FT's article cover pic speaks volumes about their opinion
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2134019904097632524
+  date: '2026-12-18'
+  excerpt: FT's article cover pic speaks volumes about their opinion
+  image: ''
 - title: Unit tests aren't enough to protect a production app running on AWS. Chaos
     testing and Red Teams are...
   source: twitter
@@ -1189,21 +1203,3 @@
   excerpt: Rocky Surf + Herdr Rocky Surf MCP or UI is used to create and manage VMs
     running in your own cloud Herdr manages the agents running on the VMs
   image: ''
-- title: Rocky Surf and @herdrdev make an amazing pair. Rocky Surf makes it easy to
-    spin up servers in your o...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2098813902297448957
-  date: '2026-09-12'
-  excerpt: Rocky Surf and @herdrdev make an amazing pair. Rocky Surf makes it easy
-    to spin up servers in your own cloud with your favorite coding agents installed,
-    whereas Herdr makes it easy to manage multiple ...
-  image: https://pbs.twimg.com/news_img/2098213879947952132/2G1x2Gn7?format=jpg&name=orig
-- title: 'Rocky Surf implements two things that will quickly become tables stakes
-    for all software: 1. UI inte...'
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2098239704982233297
-  date: '2026-09-11'
-  excerpt: 'Rocky Surf implements two things that will quickly become tables stakes
-    for all software: 1. UI interface for humans and MCP interface for agents 2. Extensible
-    architecture so that customization, even...'
-  image: https://pbs.twimg.com/news_img/2098213879947952132/2G1x2Gn7?format=jpg&name=orig
