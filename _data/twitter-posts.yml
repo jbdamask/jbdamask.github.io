@@ -2,6 +2,12 @@
 # Fetches latest tweets and merges with existing posts
 # Keeps max 150 most recent tweets (LIFO)
 
+- title: Very happy about this, even if the first contact was funny
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2135099869324874077
+  date: '2026-12-21'
+  excerpt: Very happy about this, even if the first contact was funny
+  image: ''
 - title: Good stuff. I asked Claude code to make an editor that included videos so
     it went with a Rickroll fo...
   source: twitter
@@ -1194,12 +1200,4 @@
   excerpt: I expect that all new software designed for humans is usable by agents
     (not computer use) I expect that all new software will allow me to extend its
     primary feature set
-  image: ''
-- title: Rocky Surf + Herdr Rocky Surf MCP or UI is used to create and manage VMs
-    running in your own cloud H...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2099110104037494963
-  date: '2026-09-13'
-  excerpt: Rocky Surf + Herdr Rocky Surf MCP or UI is used to create and manage VMs
-    running in your own cloud Herdr manages the agents running on the VMs
   image: ''
