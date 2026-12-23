@@ -1,6 +1,13 @@
 # External posts from LinkedIn, Twitter, etc.
 # Add your posts here and they'll appear in the unified feed
 
+- title: "No AI today, just fish: our Feast of the Seven Fishes"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7541262762610540544/
+  date: 2026-12-22
+  excerpt: "The star of my family's Feast of the Seven Fishes was yellowtail snapper roasted on a bed of yu choy with ginger, lap cheong, garlic, soy sauce, and chili crisp. It cooks easy, looks fancy, and makes a bunch of people very happy. Recipe included."
+  image: ""
+
 - title: "Chaos testing and red teams for AWS apps"
   source: linkedin
   url: https://www.linkedin.com/feed/update/urn:li:activity:7539360020417720321/
