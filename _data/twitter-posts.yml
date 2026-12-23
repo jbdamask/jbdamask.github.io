@@ -2,6 +2,38 @@
 # Fetches latest tweets and merges with existing posts
 # Keeps max 150 most recent tweets (LIFO)
 
+- title: To think I used to type this stuff by hand
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2135563879476531224
+  date: '2026-12-23'
+  excerpt: To think I used to type this stuff by hand
+  image: ''
+- title: I've spent most of the last two years with frontier models but I still can't
+    believe this. Opus 5.6 ...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2135559771453616549
+  date: '2026-12-23'
+  excerpt: I've spent most of the last two years with frontier models but I still
+    can't believe this. Opus 5.6 built me a full digital music station in about an
+    hour and ChatGPT Skydive figured out how to use it...
+  image: https://pbs.twimg.com/news_img/2135555792128684032/ImCpd5t6?format=jpg&name=orig
+- title: The oncoming onslaught of high-end/AI slop demo videos is just going to be
+    insane in 2027. This was ...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2135524744489492501
+  date: '2026-12-22'
+  excerpt: The oncoming onslaught of high-end/AI slop demo videos is just going to
+    be insane in 2027. This was created by ChatGPT Skydive in about 3 minutes, including
+    the walkthrough, video editing, and music c...
+  image: ''
+- title: I just re-upgraded to ChatGPT Premium because I wanted to try Skydive. We'll
+    see
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2135518386499010721
+  date: '2026-12-22'
+  excerpt: I just re-upgraded to ChatGPT Premium because I wanted to try Skydive.
+    We'll see
+  image: ''
 - title: Very happy about this, even if the first contact was funny
   source: twitter
   url: https://twitter.com/jbdamask/status/2135099869324874077
@@ -1167,37 +1199,4 @@
   excerpt: By having a good process and docs for my apps, I'm able to rubber stamp
     nearly all agent PRs. The only times I don't are if an agent a) made a large change;
     b) got the UX egregiously wrong Even these ...
-  image: ''
-- title: This is going to be fun. I'm building a mobile app to help me improve at
-    rock climbing. Fired up a R...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2100227399665238417
-  date: '2026-09-16'
-  excerpt: This is going to be fun. I'm building a mobile app to help me improve at
-    rock climbing. Fired up a Rocky Surf server, worked out the initial plan, had
-    Claude decompose into epics and loop-built overni...
-  image: ''
-- title: Tell me again, why do businesses need phones?
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2099957952098586873
-  date: '2026-09-15'
-  excerpt: Tell me again, why do businesses need phones?
-  image: ''
-- title: Spinning up cloud VMs for agentic coding has never been easier. With Rocky
-    Surf you just pick a clou...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2099656604689850410
-  date: '2026-09-15'
-  excerpt: Spinning up cloud VMs for agentic coding has never been easier. With Rocky
-    Surf you just pick a cloud, a box size, an agentic coding harness and poof. Bob's
-    your uncle
-  image: ''
-- title: I expect that all new software designed for humans is usable by agents (not
-    computer use) I expect t...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2099112044020547898
-  date: '2026-09-13'
-  excerpt: I expect that all new software designed for humans is usable by agents
-    (not computer use) I expect that all new software will allow me to extend its
-    primary feature set
   image: ''
