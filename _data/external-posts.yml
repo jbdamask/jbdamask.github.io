@@ -1,6 +1,20 @@
 # External posts from LinkedIn, Twitter, etc.
 # Add your posts here and they'll appear in the unified feed
 
+- title: "Building an audio remix station, then driving it by voice"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7541609912578035712/
+  date: 2026-12-23
+  excerpt: "I gave Claude Opus 5.6 a rambling 383-word prompt for a digital music studio that splits a song into individual tracks, and it was done in about an hour. Then I pointed ChatGPT Skydive at it and gave directions the way I'd talk to a recording engineer."
+  image: ""
+
+- title: "Think, do, check: imagining life after recursive self-improvement"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7541549300590325760/
+  date: 2026-12-23
+  excerpt: "The faster we cycle through think, do, check, the faster we learn, and that's true for AI getting better at making AI. Our ability to imagine the future isn't speeding up at the same rate. The Wright Brothers pictured human flight, but not booking vacations with points."
+  image: ""
+
 - title: "No AI today, just fish: our Feast of the Seven Fishes"
   source: linkedin
   url: https://www.linkedin.com/feed/update/urn:li:activity:7541262762610540544/
