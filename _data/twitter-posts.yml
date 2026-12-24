@@ -2,6 +2,15 @@
 # Fetches latest tweets and merges with existing posts
 # Keeps max 150 most recent tweets (LIFO)
 
+- title: Closed Macs Are Accessible From Claude Mobile TL;DR - A a stolen phone could
+    give the criminal vast ...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2136134594055291008
+  date: '2026-12-24'
+  excerpt: Closed Macs Are Accessible From Claude Mobile TL;DR - A a stolen phone
+    could give the criminal vast access to your laptop and third-party apps via Claude.
+    Set Claude Mobile to require face id. Turn of...
+  image: ''
 - title: To think I used to type this stuff by hand
   source: twitter
   url: https://twitter.com/jbdamask/status/2135563879476531224
@@ -1190,13 +1199,4 @@
   excerpt: Moving forward, apps that have UIs for people should also have MCPs for
     agents. Rocky Surf has this in spades. It's great to be able to spin up agent
     boxes running in the cloud of my choice from insid...
-  image: ''
-- title: By having a good process and docs for my apps, I'm able to rubber stamp nearly
-    all agent PRs. The on...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2100330033231409223
-  date: '2026-09-16'
-  excerpt: By having a good process and docs for my apps, I'm able to rubber stamp
-    nearly all agent PRs. The only times I don't are if an agent a) made a large change;
-    b) got the UX egregiously wrong Even these ...
   image: ''
