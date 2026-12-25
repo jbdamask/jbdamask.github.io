@@ -2,6 +2,12 @@
 # Fetches RSS feed (latest 5) and merges with existing posts
 # This preserves older posts not in the RSS feed
 
+- title: Closed Macs Are Accessible From Claude Mobile
+  source: substack
+  url: https://johndamask.substack.com/p/closed-macs-are-accessible-from-claude
+  date: '2026-12-24'
+  excerpt: Know how to secure your computer
+  image: https://substackcdn.com/image/fetch/$s_!V8xO!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa389961-0101-45d0-b563-238472718bff_1368x550.png
 - title: Writing with LLMs
   source: substack
   url: https://johndamask.substack.com/p/writing-with-llms
