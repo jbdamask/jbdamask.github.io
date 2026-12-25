@@ -1,6 +1,13 @@
 # External posts from LinkedIn, Twitter, etc.
 # Add your posts here and they'll appear in the unified feed
 
+- title: "Closed Macs are accessible from Claude Mobile"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7541899956379353088/
+  date: 2026-12-24
+  excerpt: "I asked Claude Mobile to grab a document and it saved the file to my laptop, which was closed. Macs wake up with the lid shut, so someone who steals an unlocked phone could reach your files and logged-in sites. Require Face ID for Claude Mobile and quit Claude Desktop before closing the lid."
+  image: ""
+
 - title: "Building an audio remix station, then driving it by voice"
   source: linkedin
   url: https://www.linkedin.com/feed/update/urn:li:activity:7541609912578035712/
