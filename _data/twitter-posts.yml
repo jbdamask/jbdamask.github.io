@@ -2,6 +2,15 @@
 # Fetches latest tweets and merges with existing posts
 # Keeps max 150 most recent tweets (LIFO)
 
+- title: The top Hacker News story on Monday was a 300-word post titled "I'm Exhausted,"
+    from a developer wit...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2137903575372103776
+  date: '2026-12-29'
+  excerpt: The top Hacker News story on Monday was a 300-word post titled "I'm Exhausted,"
+    from a developer with 15 years in the field. The author works remotely, far from
+    any colleague, and now asks AI about ev...
+  image: ''
 - title: Closed Macs Are Accessible From Claude Mobile TL;DR - A a stolen phone could
     give the criminal vast ...
   source: twitter
@@ -1190,13 +1199,4 @@
   url: https://twitter.com/jbdamask/status/2100399278824800537
   date: '2026-09-17'
   excerpt: Yay Jev Boo sleep
-  image: ''
-- title: Moving forward, apps that have UIs for people should also have MCPs for agents.
-    Rocky Surf has this ...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2100394835588858270
-  date: '2026-09-17'
-  excerpt: Moving forward, apps that have UIs for people should also have MCPs for
-    agents. Rocky Surf has this in spades. It's great to be able to spin up agent
-    boxes running in the cloud of my choice from insid...
   image: ''
