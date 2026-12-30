@@ -1,6 +1,13 @@
 # External posts from LinkedIn, Twitter, etc.
 # Add your posts here and they'll appear in the unified feed
 
+- title: "The rats keep coming: why your app needs a Sentinel"
+  source: linkedin
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7543801451106619392/
+  date: 2026-12-29
+  excerpt: "My phone blew up with alerts from the Sentinel I built to watch Now I Get It for hackers. If you have an app on the internet, expect the bad guys to come for it. Harden it before launch, build a Sentinel tuned to your production environment, and give your agent an investigation skill for the logs."
+  image: ""
+
 - title: "Closed Macs are accessible from Claude Mobile"
   source: linkedin
   url: https://www.linkedin.com/feed/update/urn:li:activity:7541899956379353088/
