@@ -2,6 +2,21 @@
 # Fetches latest tweets and merges with existing posts
 # Keeps max 150 most recent tweets (LIFO)
 
+- title: yeesh...makes it tricky for us claude fans
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2138334668478960104
+  date: '2026-12-30'
+  excerpt: yeesh...makes it tricky for us claude fans
+  image: ''
+- title: The rats keep coming. My phone started blowing up today with messages from
+    the Sentinel protecting m...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2138258968996696331
+  date: '2026-12-30'
+  excerpt: The rats keep coming. My phone started blowing up today with messages from
+    the Sentinel protecting my app, Now I Get It ( The Sentinel is a piece of code
+    that continuously monitors for hackers. I inst...
+  image: https://pbs.twimg.com/news_img/2138258972041756672/ji6Sby5F?format=jpg&name=orig
 - title: The top Hacker News story on Monday was a 300-word post titled "I'm Exhausted,"
     from a developer wit...
   source: twitter
@@ -1185,18 +1200,4 @@
   url: https://twitter.com/jbdamask/status/2100609774035316865
   date: '2026-09-17'
   excerpt: Remember to always look for llms.txt!
-  image: ''
-- title: Azure's console could benefit from Jev. Why do I have to go through the entire
-    wizard only to be tol...
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2100557940436398337
-  date: '2026-09-17'
-  excerpt: Azure's console could benefit from Jev. Why do I have to go through the
-    entire wizard only to be told there's an error?
-  image: ''
-- title: Yay Jev Boo sleep
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2100399278824800537
-  date: '2026-09-17'
-  excerpt: Yay Jev Boo sleep
   image: ''
