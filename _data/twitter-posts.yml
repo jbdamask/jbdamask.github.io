@@ -2,6 +2,14 @@
 # Fetches latest tweets and merges with existing posts
 # Keeps max 150 most recent tweets (LIFO)
 
+- title: If you're having an agent build your website, have it also include an in-line
+    editor so you can easi...
+  source: twitter
+  url: https://twitter.com/jbdamask/status/2138705949707948366
+  date: '2026-12-31'
+  excerpt: If you're having an agent build your website, have it also include an in-line
+    editor so you can easily make changes yourself.
+  image: ''
 - title: yeesh...makes it tricky for us claude fans
   source: twitter
   url: https://twitter.com/jbdamask/status/2138334668478960104
@@ -1194,10 +1202,4 @@
   url: https://twitter.com/jbdamask/status/2100626857586512210
   date: '2026-09-17'
   excerpt: Anyone know how to pronounce Noul?
-  image: ''
-- title: Remember to always look for llms.txt!
-  source: twitter
-  url: https://twitter.com/jbdamask/status/2100609774035316865
-  date: '2026-09-17'
-  excerpt: Remember to always look for llms.txt!
   image: ''
